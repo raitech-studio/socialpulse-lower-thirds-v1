@@ -1,0 +1,50 @@
+SocialPulse Lower Thirds Studio - CC0 1.0 Universal
+============================================================
+Version : 1.0
+Pack    : SocialPulse_LowerThirds_v1.0_Full_2400_Pack.zip
+Content : 2,400 vector lower-third templates (300 styles x 8 platforms)
+Builder : SocialPulse procedural SVG engine 1.0.0
+
+COMMERCIAL-READY DEDICATION
+---------------------------
+To the extent possible under law, all copyright and related or neighbouring
+rights associated with this pack have been waived. This work is dedicated to
+the public domain under the Creative Commons CC0 1.0 Universal Public Domain
+Dedication (https://creativecommons.org/publicdomain/zero/1.0/).
+
+You may copy, modify, remix, recolour, redistribute and sell the results,
+including for commercial and monetized use, with ZERO attribution required.
+
+FREE FOR (non-exhaustive)
+-------------------------
+  - YouTube videos, Shorts, live streams, members-only and monetized channels
+  - TikTok, Instagram Reels, Stories, Threads and carousels
+  - X / Twitter video, Twitch and Kick broadcasts, LinkedIn and Podcast video
+  - Client work, agency deliverables and commercial templates
+  - Paid courses, ads, product launches and TV / OTT broadcast graphics
+
+RESTRICTIONS
+------------
+None. You are not required to credit SocialPulse. You may relicense derived
+artwork under your own terms. No trademark rights are granted for the platform
+names (YouTube, Instagram, TikTok, X, Twitch, Kick, LinkedIn, Podcast) or their
+logos, which remain the property of their respective owners and are referenced
+here only as compatibility labels.
+
+TECHNICAL NOTES
+---------------
+Every SVG exposes the editable hooks  id="lt-name", id="lt-sub", id="lt-cta"
+and id="lt-accent" plus  data-anim="..."  animation metadata. All fonts are
+declared as local system stacks - no external font URL or web request is
+embedded, so files stay fully offline and privacy-safe.
+
+NO WARRANTY
+-----------
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+USE OF THE WORK.
+
+CC0 1.0 Universal - Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/

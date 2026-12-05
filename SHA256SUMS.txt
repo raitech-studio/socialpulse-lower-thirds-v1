@@ -1,0 +1,26 @@
+# SocialPulse Lower Thirds Studio - SHA-256 checksums
+# Version 1.0 | 10 files listed below
+#
+# Verify on Windows : certutil -hashfile <file> SHA256
+# Verify on macOS   : shasum -a 256 <file>
+# Verify on Linux   : sha256sum -c SHA256SUMS.txt
+#
+# NOTE ON THE MASTER PACK DIGEST
+# The master pack line records the digest of the archive as it was sealed with
+# 2,402 members (2,400 SVGs + LICENSE_CC0.txt + SocialPulse_catalog.csv), i.e.
+# before this very file was appended as member 2,403. A ZIP cannot contain the
+# hash of the finished archive inside itself; the authoritative post-seal digest
+# is published beside the archive as
+#     dist/zips/SocialPulse_LowerThirds_v1.0_Full_2400_Pack.zip.sha256
+#
+
+6b48d43b51e12d0d1ba4dde015ad89e49117f45a47dac8774286b148de99383b  SocialPulse_01_YouTube.zip                     
+b5142d6ce9bf63d5af072bf648c5968841ed28ded5c5bd115a25a13a5a128688  SocialPulse_02_Instagram.zip                   
+39776a7b8ee9109571a9353463e384f055878207df6b9deb221976f5ada5119c  SocialPulse_03_TikTok.zip                      
+1ee9b84f6545957a3121c7e341ac4ef1b1a9f57e800dcd3152474fc7fb225e7e  SocialPulse_04_X_Twitter.zip                   
+6a9806a73aedbc9051c3be4965a6aed5bff5af3d3589c18066f3f5c76669f6d7  SocialPulse_05_Twitch.zip                      
+0f75ff0f62535ddd0605f80d858c62e4af53da6abed84195d9d5b9ad874fd405  SocialPulse_06_Kick.zip                        
+07f746388b625643d3a5f709fe50021b84679b88fccb4efcb5ecce65514d9161  SocialPulse_07_LinkedIn.zip                    
+cba41b2fb022c1ca2dabc71267bb310030f6137a4a54f10a05769685c023bdc3  SocialPulse_08_Podcast.zip                     
+cb2bd423fb5c20e76084dc6559516c7ae850b7f9bb1c6bc744924d705b45a243  SocialPulse_catalog.csv                        
+39c65f474dbcec740a07e144c87494ba5452ec8f7ce4f87ee523f00913bd6db2  SocialPulse_LowerThirds_v1.0_Full_2400_Pack.zip
